@@ -37,6 +37,7 @@ Inventory, Purchase, Sales, Invoicing / Accounting, Quality, CRM, Contacts.
 │   ├── partners.csv        # 15 customers and 8 vendors (with credit limits)
 │   └── products.csv        # 30 medicines (lot tracking, expiry settings)
 ├── docs/
+│   ├── Pharma_Bridge_Project_Document.md   # full project documentation
 │   ├── configuration-guide.md
 │   └── test-plan.md
 ├── presentation/
@@ -45,7 +46,7 @@ Inventory, Purchase, Sales, Invoicing / Accounting, Quality, CRM, Contacts.
 └── screenshots/            # system screenshots
 ```
 
-The full project documentation (Project Planning, Stakeholder Analysis, Database Design, UI/UX Design) is submitted separately as a PDF link.
+The full project documentation (project planning, stakeholder analysis, database design, UI/UX design, validation and rollout) is in [`docs/Pharma_Bridge_Project_Document.md`](docs/Pharma_Bridge_Project_Document.md), also available as a [PDF](docs/Pharma_Bridge_Project_Document.pdf).
 
 ## How to Reproduce the System
 
