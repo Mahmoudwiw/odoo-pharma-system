@@ -21,7 +21,7 @@ The company works with spreadsheets and paper, which causes stock mismatches, ex
 | Returns and expired stock | Quarantine location |
 | Customer credit control | Sales Credit Limit with a limit per customer |
 | Pricing | Pricelist with quantity discounts for hospitals and distributors |
-| Costing | Average cost with automated (perpetual) inventory valuation |
+| Costing | Inventory valuation with Landed Cost |
 | Traceability | Lot traceability from vendor receipt to customer delivery |
 
 ## Modules Used
